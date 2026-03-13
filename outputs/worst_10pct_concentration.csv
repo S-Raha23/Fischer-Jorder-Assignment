@@ -1,0 +1,13 @@
+Dimension,Value,Shipments,Total_Spend,Pct_Of_Worst_Spend
+Carrier,Delhivery,2,65.0,34.75935828877005
+Carrier,DTDC,2,60.0,32.0855614973262
+Carrier,Ecom Express,1,32.0,17.11229946524064
+Carrier,Safe Express,1,30.0,16.0427807486631
+Zone,Zone 1,2,62.0,33.155080213903744
+Zone,Zone 2,2,60.0,32.0855614973262
+Zone,Zone 3,1,35.0,18.71657754010695
+Zone,Zone 4,1,30.0,16.0427807486631
+Service Level,Express,3,95.0,50.80213903743316
+Service Level,Ground,1,32.0,17.11229946524064
+Service Level,Economy,1,30.0,16.0427807486631
+Service Level,Standard,1,30.0,16.0427807486631
